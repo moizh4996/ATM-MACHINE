@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Machine</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- SweetAlert2 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="atm">
+    <h1>💳 ATM Machine</h1>
+
+    <!-- Insert Card Screen -->
+    <div id="cardScreen">
+      <button onclick="insertCard()">Insert Card</button>
+    </div>
+
+    <!-- PIN Screen -->
+    <div id="pinScreen" class="hidden">
+      <h2>Enter PIN</h2>
+      <input type="password" id="pinInput" placeholder="Enter 4-digit PIN">
+      <button onclick="checkPin()">Submit</button>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="menuScreen" class="hidden">
+      <h2>Select an Option</h2>
+      <button onclick="balanceInquiry()">Balance Inquiry</button>
+      <button onclick="cashWithdrawal()">Cash Withdrawal</button>
+      <button onclick="cashDeposit()">Cash Deposit</button>
+      <button onclick="cancelTransaction()">Cancel</button>
+    </div>
+  </div>
+</body>
+</html>
